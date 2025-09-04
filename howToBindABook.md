@@ -16,6 +16,7 @@ Saddle stitch bookbinding is an easy to learn style of bookbinding known for its
 ## Steps
 1. Fold your sheets of paper in half to create the booklet pages.
 > _You may experiment with how many pieces of paper you use. Depending on the weight of the paper, you may be able to use more or less sheets and still produce a functional book._
+> 
 > ![fold](fold.jpg)
 2. If choosing to create a cover using patterned paper, fold this paper to match the size of the booklet pages.
 3. If using a bone folder or similar tool, now use it to apply extra pressure to each individual folded paper.
